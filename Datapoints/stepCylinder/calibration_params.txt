@@ -1,0 +1,32 @@
+# StepCylinder CT-to-STL Alignment Parameters
+# Last calibrated: 2026-02-06
+
+# Raw file info
+raw_file: P00774_StepCylinder.raw
+dtype: uint16 (little-endian)
+resolution: 1355 x 1256 x 1317 (X x Y x Z)
+
+# STL file info
+stl_file: Mesh_all.stl
+stl_bounds_x: [-3.451, 3.585] cm
+stl_bounds_y: [-3.575, 3.470] cm
+stl_bounds_z: [-4.138, 4.138] cm
+
+# Calibrated alignment parameters
+voxel_size: 0.0064 cm (isotropic)
+origin_x: -4.2 cm
+origin_y: -4.0 cm
+origin_z: -4.2 cm
+
+# STL maps to CT voxel ranges:
+stl_x_voxels: [117, 1216] of 1355
+stl_y_voxels: [66, 1167] of 1256
+stl_z_voxels: [10, 1303] of 1317
+
+# CT to STL percentage mapping at 50%:
+# - Z 50% -> STL 50.2%
+# - Y 50% -> STL 51.1%
+# - X 50% -> STL 51.0%
+
+# Usage example:
+# python align_stl_v5.py --voxel_size 0.0064 --origin_x -4.2 --origin_y -4.0 --origin_z -4.2

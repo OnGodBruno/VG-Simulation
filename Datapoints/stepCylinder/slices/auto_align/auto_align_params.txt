@@ -1,0 +1,16 @@
+# Auto-computed CT-STL alignment parameters
+
+voxel_size: 0.006248
+
+origin_x: -4.2259
+origin_y: -3.9498
+origin_z: -4.1140
+
+# STL bounding box
+stl_min: [-3.4512, -3.5749, -4.1378]
+stl_max: [3.5854, 3.4704, 4.1378]
+stl_extent: [7.0366, 7.0454, 8.2756]
+
+# CT object bounding box (voxels, XYZ)
+ct_bbox_min: [124, 60, 0]
+ct_bbox_max: [1251, 1187, 1316]
